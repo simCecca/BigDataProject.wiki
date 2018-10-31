@@ -37,4 +37,4 @@ The analyzes with these three instruments were carried out locally and on amazon
 
 ## Job 3
 
-![job3](http://simonececcarelli.altervista.org/BigData/AmazonFineFood/ThirdLocal.PNG)
+![job3](http://simonececcarelli.altervista.org/BigData/AmazonFineFood/thirdLocal.PNG)
