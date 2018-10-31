@@ -26,3 +26,15 @@ The analyzes with these three instruments were carried out locally and on amazon
 1. Generate, for each year, the ten words that were most used in the reviews (field summary) in order of frequency, indicating, for each word, its frequency, or the number of occurrences of the word in the reviews of that year.
 2. Generate, for each product, the average score obtained in each of the years between 2003 and 2012, indicating ProductId followed by all the average scores obtained in the years of the interval. The result must be ordered according to the ProductId
 3. Generate pairs of products that have at least one user in common, or that have been reviewed by the same user, indicating, for each pair, the number of users in common. The result must be ordered according to the ProductId of the first element of the couple and, if possible, must not present duplicates.
+
+## Job 1
+
+![job1](http://simonececcarelli.altervista.org/BigData/AmazonFineFood/firstLocal.PNG)
+
+## Job 2
+
+![job2](http://simonececcarelli.altervista.org/BigData/AmazonFineFood/secondLocal.PNG)
+
+## Job 3
+
+![job3](http://simonececcarelli.altervista.org/BigData/AmazonFineFood/ThirdLocal.PNG)
